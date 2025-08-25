@@ -1,0 +1,137 @@
+.Project h2{
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid;
+    padding: 16px 0px 16px 0px;
+    margin: 10px 0px 10px 0px;
+}
+.container{
+    width: 300px;
+    position: static;
+}
+.child-1{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    margin: 10px;
+}
+.subchild-1{
+    display: flex;
+    position: relative;
+    width: 300px;
+}
+.subchild-1 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild-2{
+    display: flex;
+    position: relative;
+    width: 300px;
+}
+.subchild-2 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild-3{
+    display: flex;
+    position: relative;
+    width: 300px;
+}
+.subchild-3 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild-4{
+    display: flex;
+    position: relative;
+    width: 300px;
+}
+.subchild-4 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.child-2{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    margin: 10px;
+}
+.subchild-5{
+    display: flex;
+    position: relative;
+    width: 300px;
+}
+.subchild-5 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild-6{
+    display: flex;
+    position: relative;
+    width: 300px;
+}
+.subchild-6 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild-7{
+    display: flex;
+    position: relative;
+    width: 300px;
+}
+.subchild-7 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild-8{
+    display: flex;
+    position: relative;
+    width: 300px;
+}
+.subchild-8 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+img{
+    width: 100%;
+}
+.about{
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid;
+    padding: 16px 0px 16px 0px;
+    margin: 10px 0px 10px 0px;
+}
